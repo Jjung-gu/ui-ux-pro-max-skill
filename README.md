@@ -65,7 +65,7 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 </p>
 
 <p align="center">
-  <sub><b>Visual inspiration, not a benchmark.</b> An author-supplied project recorded <i>before</i> this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see <a href="https://github.com/viettranx/3dviz-pro-max/blob/main/docs/demos/README.md">media provenance</a>.</sub>
+  <sub><b>Visual inspiration, not a benchmark.</b> An author-supplied project recorded <i>before</i> this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill. See <a href="https://github.com/viettranx/3dviz-pro-max/blob/main/docs/demos/README.md">media provenance</a>.</sub>
 </p>
 
 <p align="center">
@@ -235,20 +235,20 @@ See [`styles.csv`](src/ui-ux-pro-max/data/styles.csv) for the full taxonomy and 
 
 ## 💎 Basic vs. Premium Version Comparison
 
-Many users ask about the differences between the open-source and premium versions. Here is a detailed breakdown to help you choose the right fit for your workflow.
+The open-source and premium versions differ as follows.
 
 ### 🟢 Basic Version (This Repository)
-* **Fully Open Source:** Perfect for individual developers, hobbyists, and standard projects.
+* **Fully Open Source:** Suited to individual developers, hobbyists, and standard projects.
 * **Core UI/UX Intelligence:** Full access to 80 searchable UI styles (51 active), 194 product types, color palettes, and curated font pairings.
-* **Smart Recommendations:** Built-in BM25 search engine for highly accurate design matching.
+* **Smart Recommendations:** Built-in BM25 search engine that matches designs to your query.
 * **Cross-Platform Support:** Stack-specific guidelines supporting 22 major frameworks (React, Vue, Tailwind, iOS, Android, etc.).
-* **Design System Generation:** Instantly generate tailored UI rules, patterns, and logic via CLI.
+* **Design System Generation:** Generate UI rules, patterns, and logic for your project via CLI.
 
 ### 🟡 Premium Version
 * **Extended Brand Design Skills:** Goes beyond UI/UX to include Brand Identity generation, Logo Design, Corporate Identity Programs (CIP), Banners, Presentation Slides, and custom Iconography.
-* **Advanced Asset Creation:** Deep integration with AI-powered image generation to create real visual assets, not just placeholders.
-* **Enterprise Architecture:** A more comprehensive and scalable Design Token architecture, built for large-scale team deployments.
-* **Priority Support:** Dedicated technical assistance for teams and professionals who need an uninterrupted full design workflow.
+* **Advanced Asset Creation:** AI image generation produces real visual assets instead of placeholders.
+* **Enterprise Architecture:** A Design Token architecture that scales to large team deployments.
+* **Priority Support:** Dedicated technical support for teams that run the full design workflow.
 
 👉 *For more details on upgrading to the Premium tier, visit [uupm.cc](https://uupm.cc).*
 
@@ -330,7 +330,7 @@ uipro uninstall --global    # Remove from global install
 
 ## Prerequisites
 
-Python 3.x is required for the search script (standard library only — the scripts install nothing and make no network calls).
+Python 3.x is required for the search script (standard library only; the scripts install nothing and make no network calls).
 
 Check if Python is installed:
 
@@ -338,7 +338,7 @@ Check if Python is installed:
 python3 --version
 ```
 
-If it is missing, install it yourself from [python.org](https://www.python.org/downloads/) or with your OS package manager (Homebrew, apt, winget). These install steps are for **you, the human user** — AI agents using this skill should never install software on your machine; they are instructed to ask you instead.
+If it is missing, install it yourself from [python.org](https://www.python.org/downloads/) or with your OS package manager (Homebrew, apt, winget). These install steps are for **you, the human user**. AI agents using this skill should never install software on your machine; they are instructed to ask you instead.
 
 ## Usage
 
@@ -798,7 +798,7 @@ npx ui-ux-pro-max-cli init --ai claude
 
 ### Python not found when running design system commands
 
-The search scripts require Python 3.x. Install it manually from [python.org](https://www.python.org/downloads/) or with your OS package manager (Homebrew, apt, winget). AI agents should not install it for you — they are instructed to ask you instead.
+The search scripts require Python 3.x. Install it manually from [python.org](https://www.python.org/downloads/) or with your OS package manager (Homebrew, apt, winget). AI agents should not install it for you; they are instructed to ask you instead.
 
 ### Design system output is cut off / fields truncated
 
